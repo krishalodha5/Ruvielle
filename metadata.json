@@ -1,0 +1,6 @@
+{
+  "name": "Ruvielle",
+  "description": "Transform 2D architectural drawings and floor plans into interactive 3D layouts using vision AI object detection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
